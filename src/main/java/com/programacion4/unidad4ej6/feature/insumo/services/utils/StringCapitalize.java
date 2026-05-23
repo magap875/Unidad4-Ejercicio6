@@ -1,4 +1,4 @@
-package com.programacion4.unidad4ej6.utils;
+package com.programacion4.unidad4ej6.feature.insumo.services.utils;
 
 public class StringCapitalize {
     
