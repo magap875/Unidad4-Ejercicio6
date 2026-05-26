@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Inicio</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Sistema de Gestión de Insumos</h1>
+
+        <div class="cont-boton">
+            <a th:href="@{/insumos/nuevo}">Crear un insumo</a>
+            <a th:href="@{/insumos}">Ver insumos existentes</a>
+        </div>
+    </div>
+</body>
+
+</html>

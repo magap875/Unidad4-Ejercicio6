@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffe6f2, #f3e8ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #4b2e4f;
+    padding: 30px;
+}
+
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(170, 120, 180, 0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #b14eb5;
+    font-size: 2rem;
+}
+
+a,
+button {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #d291ff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+a:hover,
+button:hover {
+    background-color: #d6baeb;
+    transform: translateY(-2px);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #7b4a7d;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #eccbff;
+    border-radius: 12px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #c56cf0;
+    box-shadow: 0 0 8px rgba(197, 108, 240, 0.3);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+thead {
+    background-color: #d291ff;
+    color: white;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #faf0ff;
+}
+
+tbody tr:hover {
+    background-color: #f3d9ff;
+    transition: 0.2s;
+}
+
+span {
+    font-size: 13px;
+    color: #e63973;
+}
+
+.volver {
+    text-align: center;
+    background-color: transparent;
+    border: 1px solid #d291ff;
+    color: #7B4A7D;
+}
+
+.volver:hover{
+    background-color: #FCE6F5;
+    transform: translateY(-2px);
+}
+
+.cont-boton{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.guardar{
+    margin-bottom: 20px;
+}

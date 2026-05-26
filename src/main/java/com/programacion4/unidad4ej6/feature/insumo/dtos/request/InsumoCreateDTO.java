@@ -24,6 +24,10 @@ public class InsumoCreateDTO {
     @Pattern(regexp = "^LUMI-\\d{4}$", message = "El código interno debe seguir el formato LUMI-XXXX (donde X son números)")
     private String codigoInterno;
 
+    @NotNull(message = "El stock es requerido")
+    @Positive(message = "El stock debe ser mayor a 0")
+    private Long stockActual;
+
     @NotNull(message = "El precio en dólares es requerido")
     @Positive(message = "El precio en dólares debe ser mayor a 0")
     private Double precioEnDolares;

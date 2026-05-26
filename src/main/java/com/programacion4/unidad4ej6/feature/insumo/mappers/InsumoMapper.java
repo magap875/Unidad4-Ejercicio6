@@ -31,7 +31,7 @@ public class InsumoMapper {
         return Insumo.builder()
                 .nombre(insumoCreateDTO.getNombre())
                 .codigoInterno(insumoCreateDTO.getCodigoInterno())
-                .stockActual(0L)
+                .stockActual(insumoCreateDTO.getStockActual())
                 .activo(true)
                 .precioEnDolares(insumoCreateDTO.getPrecioEnDolares())
                 .valorDolarReferencia(insumoCreateDTO.getValorDolarReferencia())

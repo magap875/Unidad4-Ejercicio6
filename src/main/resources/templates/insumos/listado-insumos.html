@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Listado</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Listado de Insumos</h1>
+
+        <p th:if="${#lists.isEmpty(insumos)}">
+            No hay insumos registrados.
+        </p>
+
+        <table border="1" th:if="${not #lists.isEmpty(insumos)}">
+
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Código interno</th>
+                <th>Stock</th>
+                <th>Precio en dólares</th>
+                <th>Valor dólar referencia</th>
+                <th>Precio en pesos</th>
+            </tr>
+
+            <tr th:each="insumo : ${insumos}">
+                <td th:text="${insumo.id}"></td>
+                <td th:text="${insumo.nombre}"></td>
+                <td th:text="${insumo.codigoInterno}"></td>
+                <td th:text="${insumo.stockActual}"></td>
+                <td th:text="${insumo.precioEnDolares}"></td>
+                <td th:text="${insumo.valorDolarReferencia}"></td>
+                <td th:text="${insumo.precioEnPesos}"></td>
+            </tr>
+
+        </table>
+
+        <br>
+
+        <a th:href="@{/}" class="volver">Volver</a>
+    </div>
+</body>
+
+</html>
